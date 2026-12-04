@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=/Users/mikomac/Developer/OSS/laravel-passkey/target/debug/build/mime_guess-60f7ebc4faacb67c/out/mime_types_generated.rs

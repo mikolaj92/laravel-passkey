@@ -1,0 +1,28 @@
+[package]
+name = "laravel-passkey"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Passkey authentication for Laravel Rust applications"
+repository = "https://github.com/mikolaj92/laravel-passkey"
+homepage = "https://github.com/mikolaj92/laravel-passkey"
+documentation = "https://docs.rs/laravel-passkey"
+keywords = ["laravel", "passkey", "webauthn", "authentication"]
+categories = ["web-programming", "authentication"]
+
+[dependencies]
+laravel-rust = { version = "0.2", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["time", "macros", "rt"] }
+tracing = "0.1"
+chrono = { version = "0.4", features = ["serde"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+[lib]
+name = "laravel_passkey"
+path = "src/lib.rs"
